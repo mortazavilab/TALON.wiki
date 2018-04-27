@@ -17,6 +17,7 @@ After fixing the TranscriptClean bug, I performed the following analysis on PB36
 * **Removed any remaining non-canonical transcripts from the TranscriptClean results independently.**
 * **Ran TALON v0.1-alpha on the output together**
 * **Ran plot_talon.R on the TALON output in order to assess transcript reproducibility.** The script applied a filter such that transcripts that only appeared once in the data were removed. Transcripts that appeared twice or more (not necessarily in the same library) were kept, and these are the ones shown in the plots.
+
 The exact scripts I used can be found here: [talon_4-22-18_scripts.zip](https://github.com/dewyman/TALON/files/1956717/talon_4-22-18_scripts.zip) 
 
 Run directory: /bio/dwyman/pacbio_f2016/GM12878/TALON_v0.1-alpha_PB36-PB38_4-22-18
