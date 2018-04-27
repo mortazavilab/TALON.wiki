@@ -1,3 +1,5 @@
+## TALON run: ENCODE UCI-Caltech spring retreat 4/20/18
+
 To prepare for the ENCODE UCI-Caltech spring retreat on 4/20/18, I performed the following analysis of the GM12878 libraries PB36 and PB38:
 * **Ran STAR on each library independently**
 * **RAN TALON on the output of the STAR runs together**
