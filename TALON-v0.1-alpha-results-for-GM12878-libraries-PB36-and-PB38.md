@@ -23,7 +23,6 @@ The exact scripts I used can be found here: [talon_4-22-18_scripts.zip](https://
 Run directory: /bio/dwyman/pacbio_f2016/GM12878/TALON_v0.1-alpha_PB36-PB38_4-22-18
 
 ### Results:
-Left: Genes detected in PB36 and PB38. 87% were shared.
-
-Right: Isoforms detected in PB36 and PB38. 76% were shared. 
+* Left: Genes detected in PB36 and PB38. 87% were shared.
+* Right: Isoforms detected in PB36 and PB38. 76% were shared. 
 <img src="https://user-images.githubusercontent.com/8904542/39388566-e97a385e-4a35-11e8-9dae-513b2e3e20f7.png" width="50%"/><img src="https://user-images.githubusercontent.com/8904542/39388570-ec4ad958-4a35-11e8-91f5-d2c81ce13af0.png" width="50%"/>
