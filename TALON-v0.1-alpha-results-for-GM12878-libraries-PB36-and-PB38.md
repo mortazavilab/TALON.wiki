@@ -1,0 +1,4 @@
+To prepare for the ENCODE UCI-Caltech spring retreat on 4/20/18, I performed the following analysis of the GM12878 libraries PB36 and PB38:
+* Ran STAR on each library independently
+* RAN TALON on the output of the STAR runs together
+* Ran plot_talon.R on the TALON output in order to assess transcript reproducibility. The script applied a filter such that transcripts that only showed up in the data once were removed. Transcripts that appeared twice or more (not necessarily in the same library) were kept. I may want to change this in the future to require two occurrences in the same library (it is worth testing how this would affect the results). 
