@@ -23,5 +23,5 @@ The exact scripts I used can be found here: [talon_4-22-18_scripts.zip](https://
 Run directory: /bio/dwyman/pacbio_f2016/GM12878/TALON_v0.1-alpha_PB36-PB38_4-22-18
 
 ### Results:
-<img src="https://user-images.githubusercontent.com/8904542/39386687-9dd269ae-4a2a-11e8-8d5b-c1160d4f95cb.png" width="500"  />
-<img src="https://user-images.githubusercontent.com/8904542/39386689-9e0d4182-4a2a-11e8-8a3b-767bb6a34916.png" width="500"  />
+<img src="https://user-images.githubusercontent.com/8904542/39386687-9dd269ae-4a2a-11e8-8d5b-c1160d4f95cb.png" width="400"  />
+<img src="https://user-images.githubusercontent.com/8904542/39386689-9e0d4182-4a2a-11e8-8a3b-767bb6a34916.png" width="400"  />
