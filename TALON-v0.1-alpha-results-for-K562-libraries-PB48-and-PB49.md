@@ -17,3 +17,4 @@ Run directory: /bio/dwyman/pacbio_f2016/K562/TALON_v0.1-alpha_PB48-PB49_4-22-18
 
 * Left: Gene Expression Correlation
 * Right: Isoform Expression Correlation  
+<img src="https://user-images.githubusercontent.com/8904542/39410247-e9010694-4ba9-11e8-9b00-b03ae77b7e36.png" width="50%"/><img src="https://user-images.githubusercontent.com/8904542/39410249-e96e70d0-4ba9-11e8-892a-bb51830062a6.png" width="50%"/>
