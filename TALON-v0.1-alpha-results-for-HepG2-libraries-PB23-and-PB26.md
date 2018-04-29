@@ -1,1 +1,20 @@
-t
+## TALON run: 4/29/18
+I performed the following analysis on PB48 and PB49:
+* **Ran STAR on the full-length read of insert (ROIs) of each library independently**
+* **Ran TranscriptClean v1.1 on the STAR results independently**
+* **Removed any remaining non-canonical transcripts from the TranscriptClean results independently.**
+* **Ran TALON v0.1-alpha on the output together**
+* **Ran plot_talon.R on the TALON output in order to assess transcript reproducibility.** The script applied a filter such that transcripts that only appeared once in the data were removed. Transcripts that appeared twice or more (not necessarily in the same library) were kept, and these are the ones shown in the plots.
+
+The exact scripts I used can be found here: 
+
+Run directory: /bio/dwyman/pacbio_f2016/HepG2/TALON_v0.1-alpha_PB23-PB26_4-29-18
+
+### Results:
+* Left: Genes detected in PB23 and PB49. __% were shared.  
+* Right: Isoforms detected in PB23 and PB49. __% were shared.   
+<img src="" width="50%"/><img src="" width="50%"/>
+
+* Left: Gene Expression Correlation
+* Right: Isoform Expression Correlation  
+<img src="" width="50%"/><img src="" width="50%"/>
