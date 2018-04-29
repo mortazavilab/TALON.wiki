@@ -1,5 +1,5 @@
 ## TALON run: 4/22/18
-After fixing the TranscriptClean bug, I performed the following analysis on PB48 and PB49:
+I performed the following analysis on PB48 and PB49:
 * **Ran STAR on the full-length read of insert (ROIs) of each library independently**
 * **Ran TranscriptClean v1.1 on the STAR results independently**
 * **Removed any remaining non-canonical transcripts from the TranscriptClean results independently.**
