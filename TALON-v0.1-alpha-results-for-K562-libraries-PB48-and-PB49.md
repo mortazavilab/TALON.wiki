@@ -13,7 +13,7 @@ Run directory: /bio/dwyman/pacbio_f2016/K562/TALON_v0.1-alpha_PB48-PB49_4-22-18
 ### Results:
 * Left: Genes detected in PB48 and PB49. 87% were shared.  
 * Right: Isoforms detected in PB48 and PB49. 80% were shared.   
-
+<img src="https://user-images.githubusercontent.com/8904542/39410248-e956c35e-4ba9-11e8-8cc1-96e9cc95c34e.png" width="50%"/><img src="https://user-images.githubusercontent.com/8904542/39410250-e9870f32-4ba9-11e8-92e8-8a987c156a7c.png" width="50%"/>
 
 * Left: Gene Expression Correlation
 * Right: Isoform Expression Correlation  
