@@ -13,12 +13,12 @@ Run directory: /bio/dwyman/pacbio_f2016/HepG2/TALON_v0.1-alpha_PB23-PB26_4-29-18
 ### Results:
 
 #### Table 1: Read Counts 
-| Analysis stage                    | PB48          | PB49          | 
+| Analysis stage                    | PB23          | PB26          | 
 | --------------------------------- | ------------- | ------------- |
-| Total ROIs                        |        153435 |         |
+| Total ROIs                        |        153435 |         163441|
 | Full-length ROIs (input to STAR)  |          87287|         107156|
-| Uniquely mapped ROIs (input to TC)|          73239|         |
-| Canon. ROIs (input to TALON)      |          71526|         |
+| Uniquely mapped ROIs (input to TC)|          73239|          89579|
+| Canon. ROIs (input to TALON)      |          71526|          87851|
 
 * Left: Genes detected in PB23 and PB49. 77% were shared.  
 * Right: Isoforms detected in PB23 and PB49. 69% were shared.   
