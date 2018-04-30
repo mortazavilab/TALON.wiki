@@ -11,8 +11,8 @@ The exact scripts I used can be found here:
 Run directory: /bio/dwyman/pacbio_f2016/HepG2/TALON_v0.1-alpha_PB23-PB26_4-29-18
 
 ### Results:
-* Left: Genes detected in PB23 and PB49. __% were shared.  
-* Right: Isoforms detected in PB23 and PB49. __% were shared.   
+* Left: Genes detected in PB23 and PB49. 77% were shared.  
+* Right: Isoforms detected in PB23 and PB49. 69% were shared.   
 <img src="" width="50%"/><img src="" width="50%"/>
 
 * Left: Gene Expression Correlation
