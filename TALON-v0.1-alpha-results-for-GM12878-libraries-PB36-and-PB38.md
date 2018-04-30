@@ -27,8 +27,9 @@ Run directory: /bio/dwyman/pacbio_f2016/GM12878/TALON_v0.1-alpha_PB36-PB38_4-22-
 #### Table 1: Read Counts 
 | Analysis stage                    | PB36          | PB38          | 
 | --------------------------------- | ------------- | ------------- |
-| Full-length ROIs (input to STAR)  |               |               |
-| Uniquely mapped ROIs (input to TC)|               |               |
+| Total ROIs                        |         |               |
+| Full-length ROIs (input to STAR)  |        146924 |        146754 |
+| Uniquely mapped ROIs (input to TC)|         |               |
 | Canon. ROIs (input to TALON)      |               |               |
 
 
