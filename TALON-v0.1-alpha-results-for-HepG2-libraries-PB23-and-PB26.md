@@ -23,7 +23,7 @@ Run directory: /bio/dwyman/pacbio_f2016/HepG2/TALON_v0.1-alpha_PB23-PB26_4-29-18
 #### Figure 1: Gene and transcript reproducibility
 * Left: Genes detected in PB23 and PB26. 77% were shared.  
 * Right: Isoforms detected in PB23 and PB26. 69% were shared.   
-<img src="https://user-images.githubusercontent.com/8904542/39416103-133cee50-4bff-11e8-8a62-937117535497.png" width="50%"/><img src="https://user-images.githubusercontent.com/8904542/39416103-133cee50-4bff-11e8-8a62-937117535497.png" width="50%"/>
+<img src="https://user-images.githubusercontent.com/8904542/39416103-133cee50-4bff-11e8-8a62-937117535497.png" width="50%"/><img src="https://user-images.githubusercontent.com/8904542/39416105-139a6562-4bff-11e8-8515-361b7785c1e0.png" width="50%"/>
 
 #### Figure 2: Gene and transcript abundance correlation
 * Left: Gene Expression Correlation
