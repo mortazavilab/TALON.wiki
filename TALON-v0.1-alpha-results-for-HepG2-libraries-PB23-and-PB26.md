@@ -6,7 +6,7 @@ I performed the following analysis on PB48 and PB49:
 * **Ran TALON v0.1-alpha on the output together**
 * **Ran plot_talon.R on the TALON output in order to assess transcript reproducibility.** The script applied a filter such that transcripts that only appeared once in the data were removed. Transcripts that appeared twice or more (not necessarily in the same library) were kept, and these are the ones shown in the plots.
 
-The exact scripts I used can be found here: 
+The exact scripts I used can be found here: [talon_PB23-PB26_scripts_4-29-18.zip](https://github.com/dewyman/TALON/files/1959620/talon_PB23-PB26_scripts_4-29-18.zip)
 
 Run directory: /bio/dwyman/pacbio_f2016/HepG2/TALON_v0.1-alpha_PB23-PB26_4-29-18
 
