@@ -15,10 +15,10 @@ Run directory: /bio/dwyman/pacbio_f2016/K562/TALON_v0.1-alpha_PB48-PB49_4-22-18
 #### Table 1: Read Counts 
 | Analysis stage                    | PB48          | PB49          | 
 | --------------------------------- | ------------- | ------------- |
-| Total ROIs                        |        185268 |         |
+| Total ROIs                        |        185268 |        187336 |
 | Full-length ROIs (input to STAR)  |        115191 |        118004 |
-| Uniquely mapped ROIs (input to TC)|        98253 |         |
-| Canon. ROIs (input to TALON)      |        96557 |         |
+| Uniquely mapped ROIs (input to TC)|        98253 |          102085|
+| Canon. ROIs (input to TALON)      |        96557 |         100333 |
 
 #### Figure 1: Gene and transcript reproducibility 
 * Left: Genes detected in PB48 and PB49. 87% were shared.  
