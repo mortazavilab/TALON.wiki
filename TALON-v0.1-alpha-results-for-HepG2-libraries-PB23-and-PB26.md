@@ -20,10 +20,12 @@ Run directory: /bio/dwyman/pacbio_f2016/HepG2/TALON_v0.1-alpha_PB23-PB26_4-29-18
 | Uniquely mapped ROIs (input to TC)|          73239|          89579|
 | Canon. ROIs (input to TALON)      |          71526|          87851|
 
-* Left: Genes detected in PB23 and PB49. 77% were shared.  
-* Right: Isoforms detected in PB23 and PB49. 69% were shared.   
+#### Figure 1: Gene and transcript reproducibility
+* Left: Genes detected in PB23 and PB26. 77% were shared.  
+* Right: Isoforms detected in PB23 and PB26. 69% were shared.   
 <img src="" width="50%"/><img src="" width="50%"/>
 
+#### Figure 2: Gene and transcript abundance correlation
 * Left: Gene Expression Correlation
 * Right: Isoform Expression Correlation  
 <img src="" width="50%"/><img src="" width="50%"/>
