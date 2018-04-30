@@ -24,11 +24,13 @@ Run directory: /bio/dwyman/pacbio_f2016/GM12878/TALON_v0.1-alpha_PB36-PB38_4-22-
 
 ### Results:
 
-#### Read Counts:
-| Analysis stage| PB36          | PB38          | 
-| ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+#### Table 1: Read Counts 
+| Analysis stage                    | PB36          | PB38          | 
+| --------------------------------- | ------------- | ------------- |
+| Full-length ROIs (input to STAR)  |               |               |
+| Uniquely mapped ROIs (input to TC)|               |               |
+| Canon. ROIs (input to TALON)      |               |               |
+
 
 * Left: Genes detected in PB36 and PB38. 87% were shared.  
 * Right: Isoforms detected in PB36 and PB38. 76% were shared.   
