@@ -24,13 +24,14 @@ python ../talon.py \
 ```
 The file 'example_talon_QC.log' contains a record of each input transcript along with the computed coverage and identity of the alignment. During a longer TALON run, you can count the number of lines in the file in order to track how many reads have been processed so far.
 
-Now, we can explore the results of the run. To summarize how many of each transxcript were found (prior to any filtering), run:
+Now, we can explore the results of the run. To summarize how many of each transcript type were found (prior to any filtering), run:
 ```
 python ../post-TALON_tools/summarize_datasets.py \
        --db example_talon.db \
        --v \
        --o example
 ```
+Notice that the number of novel transcripts is relatively high. This is because the summary script counts every transcript model in the database, regardless of whether it would pass a biological replicate reproducibility filter or not. 
 
 To create an abundance matrix without filtering (for use computing gene expression), we run the following:
 ```
