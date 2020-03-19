@@ -1,6 +1,8 @@
-## Obtaining a table of splice junctions from your TALON database
+## Obtaining a table of splice junctions from your TALON database (or TALON GTF)
 
-After running TALON, you may want to examine splice junction usage. To do so, we have provided a tool to extract splice junctions from a TALON database.
+After running TALON, you may want to examine splice junction usage. To do so, we have provided a tool to extract splice junctions from a TALON database. Additionally, this tool can be used to extract splice junctions from a GTF, in case you want to first filter your transcript models before running this utility. 
+
+Note that this takes in either a TALON database or TALON GTF, not both!
 
 ```
 talon_get_sjs --h
