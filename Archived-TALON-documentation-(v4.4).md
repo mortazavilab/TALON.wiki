@@ -14,13 +14,13 @@ Go to the directory and run `pip install .`. This will install TALON. You can no
 
 If the above installation doesn't work, it's likely due to difficulties with MacOS allowing installation of pybedtools. A workaround is to install pybedtools using conda. To do so run `conda install -c bioconda pybedtools`, then try to `pip install .` from the TALON directory again.
 
-NOTE: Talon versions 4.2 and lower are not installable. Check the README of those releases to see how you can run the scripts from the install directory, or visit the wiki here: https://github.com/dewyman/TALON/wiki/Archived-TALON-documentation.
+NOTE: Talon versions 4.2 and lower are not installable. Check the README of those releases to see how you can run the scripts from the install directory, or visit the wiki here: https://github.com/mortazavilab/TALON/wiki/Archived-TALON-documentation-(v4.2).
 
 # How to run
 For a small, self-contained example with all necessary files included, see https://github.com/dewyman/TALON/tree/master/example
 
 ## Initializing a TALON database
-For documentation of TALON versions 4.2 and lower, see https://github.com/dewyman/TALON/wiki/Archived-TALON-documentation.
+For documentation of TALON versions 4.2 and lower, see https://github.com/mortazavilab/TALON/wiki/Archived-TALON-documentation-(v4.2).
 
 The first step in using TALON is to initialize a SQLite database from the GTF annotation of your choice (i.e. GENCODE). This step is done using talon_initialize_database, and only needs to be performed once. Keep track of the build and annotation names you choose, as these will be used downstream when running TALON and its utilities.
 
