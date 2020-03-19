@@ -2,7 +2,7 @@
 
 After running TALON, you may want to examine splice junction usage. To do so, we have provided a tool to extract splice junctions from a TALON database.
 
-```bash
+```
 talon_get_sjs --h
 
 Usage: talon_get_sjs [options]
