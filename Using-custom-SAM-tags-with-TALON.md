@@ -3,8 +3,8 @@ TALON recognizes and stores the following custom SAM tags in the *observed* tabl
 | Tag          | Type          | Description  |
 | ------------- |:-------------:| -----:|
 | fA:f      | float       |    Fraction As in post-alignment window |
-| lC:Z      | string      |    Custom label (lower-case l, capital C)  |
-| lA:Z      | string      |    Allelic label (lower-case l, capital A)|
+| lC:Z      | string      |    Custom label  |
+| lA:Z      | string      |    Allelic label |
 | tS:Z      | string      |    Transcript start support |
 | tE:Z      | string      |    Transcript end support |
 
