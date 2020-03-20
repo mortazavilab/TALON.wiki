@@ -12,8 +12,7 @@ Here we have archived documentation for previous TALON versions, as well as trou
 
 ## Troubleshooting
 * **[Formatting your GTF correctly](https://github.com/mortazavilab/TALON/wiki/Formatting-a-GTF-annotation-to-work-with-TALON)**
-* **[Guide to the TALON schema](https://github.com/mortazavilab/TALON/wiki/Guide-to-the-TALON-schema)**
 
 ## Additional topics
 * **[Extracting splice junctions from a TALON database or GTF](https://github.com/mortazavilab/TALON/wiki/Extract-splice-junctions-from-TALON-DB-or-GTF)**
-
+* **[Guide to the TALON schema](https://github.com/mortazavilab/TALON/wiki/Guide-to-the-TALON-schema)**
